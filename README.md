@@ -1,5 +1,7 @@
 # ✧ GitScore: The Mystical GitHub Engineering Scryer ✧
 
+**Live demo:** https://gitscore-rho.vercel.app
+
 GitScore is a comprehensive, mystical engineering evaluation platform that transmutes raw GitHub data into actionable developer insights. It analyzes your activities across the rift—commits, pull requests, stargazers, and constellations—to calculate a definitive "Mystical Score."
 
 ![GitScore Dashboard](https://git-score-v1.vercel.app/api/og?username=gaearon&score=94&grade=S)
